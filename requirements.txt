@@ -1,0 +1,13 @@
+transformers
+datasets
+evaluate
+torch
+accelerate
+sentencepiece
+sacrebleu
+rouge_score
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
